@@ -1,3 +1,5 @@
+## Thursday 10/14
+
 Accomplishments:
 - Created Rogue-Squadron team repository
 - Created individual branches for team members
