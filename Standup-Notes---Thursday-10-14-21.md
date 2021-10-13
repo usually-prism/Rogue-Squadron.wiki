@@ -1,5 +1,3 @@
-## Standup - Thursday 10/14/2021
-
 Accomplishments:
 - Created Rogue-Squadron team repository
 - Created individual branches for team members
