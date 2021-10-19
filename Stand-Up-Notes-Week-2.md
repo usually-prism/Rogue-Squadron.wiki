@@ -1,4 +1,4 @@
-Monday 10/18
+# Monday 10/18
 
 Jose R - Met with Salesforce dev. friend to gain more experience, working with components and a few apex classes, had some road bumps with errors, got through most of them.
 
@@ -7,3 +7,14 @@ Austin, Charles, Douglas - Studying LWC components and implementation, still a l
 Nhan - Committed Project 0, fixed some github issues, still working on organization.
 
 Everyone - Polishing Project 0 Monday afternoon.
+
+
+# 10/19/2021
+## Accomplishments:
+All team members 'finished' finished Project 0 Part 1.
+
+## Blockages:
+Experienced difficulties but have plans to resolve and improve projects.
+
+## Plans:
+Learn more LWC/Salesforce. Most likely Admin and Security related material.
