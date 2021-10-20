@@ -18,3 +18,14 @@ Experienced difficulties but have plans to resolve and improve projects.
 
 ## Plans:
 Learn more LWC/Salesforce. Most likely Admin and Security related material.
+
+# 10/20/2021
+## Accomplishments:
+Finished all Salesforces declarative exercises
+
+## Blockages:
+Charles experienced issues logging into scratch org for exercises
+
+## Plans:
+Get clarification and start working on project 0
+
