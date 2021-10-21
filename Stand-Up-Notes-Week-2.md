@@ -29,3 +29,13 @@ Charles experienced issues logging into scratch org for exercises
 ## Plans:
 Get clarification and start working on project 0
 
+# 10/21/2021
+## Accomplishments
+Successfully completed all class exercises
+
+## Blockages
+None at this time
+
+## Plans
+Continue SF lessons on declarative development
+Work on schemas, users, and security for project 0 part 2
