@@ -39,3 +39,14 @@ None at this time
 ## Plans
 Continue SF lessons on declarative development
 Work on schemas, users, and security for project 0 part 2
+
+#10/22/2021
+
+## Accomplishments
+Learning lessons. Working on projects. 
+
+##Blockages 
+Austin catching up through Lesson 5. Charles is sick, impeding progress. 
+
+##Plans
+Continue lessons, continue work on Project 0. 
