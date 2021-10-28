@@ -26,7 +26,7 @@ Continue working on Project 0 and get ready for Salesforce Administrator Exam
 Working on Project 0 part 3 and practice for the Salesforce Administrator Certificate exam.
 Nhan resolved his issue about page layout by compile page layout and dynamic form.
 
-##Blockages
+## Blockages
 None
 
 ## Plans:
