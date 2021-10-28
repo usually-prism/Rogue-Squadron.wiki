@@ -19,3 +19,15 @@ None
 
 ## Plans:
 Continue working on Project 0 and get ready for Salesforce Administrator Exam
+
+# Thursday 10/28
+
+## Accomplishment:
+Working on Project 0 part 3 and practice for the Salesforce Administrator Certificate exam.
+Nhan resolved his issue about page layout by compile page layout and dynamic form.
+
+##Blockages
+None
+
+## Plans:
+Continue working on project 0 part 3 and ready for Salesforce Administrator Exam.
