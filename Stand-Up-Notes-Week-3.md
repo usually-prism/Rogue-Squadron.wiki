@@ -31,3 +31,14 @@ None
 
 ## Plans:
 Continue working on project 0 part 3 and ready for Salesforce Administrator Exam.
+
+#Friday October 29th
+
+##Accomplishments
+Continued with lessons. Put work in projects where possible.
+
+##Blockages
+Nothing to report. 
+
+##Plans
+Continue working through lessons and projects.
