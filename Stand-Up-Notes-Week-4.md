@@ -8,3 +8,14 @@ Jose family emergency, no other blockages as of now.
 
 ## Plans:
 Polish presentations for QC on Wednesday 11/03
+
+# Monday 11/02
+
+## Accomplishments:
+Preparing for presentations and tackling trailhead badges
+
+## Blockages:
+Austin MIA, Jose has a continuing family emergency
+
+## Plans:
+Polish presentations for QC on Wednesday 11/03 and prepare for certification exam
