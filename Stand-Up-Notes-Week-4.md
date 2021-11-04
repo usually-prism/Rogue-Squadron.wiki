@@ -19,3 +19,14 @@ Austin MIA, Jose has a continuing family emergency
 
 ## Plans:
 Polish presentations for QC on Wednesday 11/03 and prepare for certification exam
+
+# Monday 11/04
+
+## Accomplishments:
+Finish the Presentations.
+
+## Blockages:
+Tight time to prepare for the Admin certificate exam.
+
+## Plans:
+Prepare for the exam and Apex code.
