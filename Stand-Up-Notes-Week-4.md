@@ -9,7 +9,7 @@ Jose family emergency, no other blockages as of now.
 ## Plans:
 Polish presentations for QC on Wednesday 11/03
 
-# Monday 11/02
+# Tuesday 11/02
 
 ## Accomplishments:
 Preparing for presentations and tackling trailhead badges
