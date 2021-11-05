@@ -30,3 +30,14 @@ Tight time to prepare for the Admin certificate exam.
 
 ## Plans:
 Prepare for the exam and Apex code.
+
+# Friday 11/05
+
+## Accomplishments:
+Finished Apex exercises
+
+## Blockages:
+None at this time.
+
+## Plans:
+Study for Salesforce certification exam
