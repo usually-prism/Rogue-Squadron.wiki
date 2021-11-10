@@ -8,3 +8,25 @@ A lot of material to review, feeling a time crunch.
 
 ## Plans:
 Study for admin certification. Review last 2 weeks of material for upcoming QC.
+
+# Tuesday 11/09
+
+## Accomplishments:
+Review Project 1 requirements and continue to study for Admin Cert exam.
+
+## Blockages:
+General struggles with Apex and Triggers; will be reviewing; Time management for Project 1 and Admin cert prep.
+
+## Plans:
+Studying for Admin cert; ask questions about Project 1
+
+# Wednesday 11/10
+
+## Accomplishment
+We did well on QC; Continued review on admin cert exam; Reviewed last weeks material.
+
+## Blockages
+Questions about Project 1
+
+## Plans
+Studying for Admin cert exam; Consider Project 1 requirements and choose a business model for project
