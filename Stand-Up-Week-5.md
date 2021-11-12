@@ -41,3 +41,14 @@ Questions about Project 1
 
 ## Plans
 Review materials were covered in the class.
+
+# Wednesday 11/12
+
+## Accomplishment
+Finished Lightning Web Component materials, Dev Hub, scratch Org, Deploy, SFDX, Lightning Cards, @wire, database with apex and LWC.
+
+## Blockages
+Confusing about Experience Cloud and Lightning Experience.
+
+## Plans
+Review class's materials and repair for Admin's Exam.
