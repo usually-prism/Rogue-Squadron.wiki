@@ -30,3 +30,14 @@ Questions about Project 1
 
 ## Plans
 Studying for Admin cert exam; Consider Project 1 requirements and choose a business model for project
+
+# Wednesday 11/11
+
+## Accomplishment
+Completed the Project 0 and some Trailhead Badges.
+
+## Blockages
+Questions about Project 1
+
+## Plans
+Review materials were covered in the class.
